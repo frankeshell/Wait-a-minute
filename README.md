@@ -15,10 +15,19 @@ The planned experience accepts pasted message text or screenshots, then presents
 - Direct users to independently verified official channels; never recommend replying to or calling contact details in a suspicious message.
 - Present assessments as guidance, not a guarantee. When in doubt, verify through the organization’s official website, app, or known phone number.
 
-## Current status
+## Run the UI prototype
 
-This repository is at its initial stage and currently contains only this README. The app, evaluation dataset, prompts, and supporting documentation described in the product concept have not yet been added. There are no setup or run commands at this stage.
+The current app is a Streamlit UI mockup. Its verdict is fixed sample content; it does not analyze pasted text or uploaded screenshots and does not send content to a service.
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+See [`docs/architecture.md`](docs/architecture.md) for the mockup behavior and its analysis limitations.
 
 ## Planned project areas
 
-As the prototype develops, the repository is expected to include a Streamlit app, analysis prompts, an evaluation harness and sample dataset, and design documentation. Local setup instructions will be added when the application and its dependencies are available.
+Future work may add message analysis, an evaluation harness, and a sample dataset. These capabilities are not part of the current UI prototype.
