@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Edge case — sender not visible</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+@media (max-width:640px){.cols{grid-template-columns:minmax(0,1fr) !important}}
+a{color:#0E6B66}a:hover{color:#0A4F4B}
+</style>
+</helmet>
+<div style="min-height: 1300px; background: #F4F6F7; font-family: 'Public Sans', system-ui, sans-serif; color: #16202A; padding: 40px 24px 72px; box-sizing: border-box">
+<main style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+
+<a href="Main.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; text-decoration: none">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+Check another message</a>
+
+<div role="status" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; padding: 18px 22px; border-radius: 14px; background: #FFF8E6; border: 1px solid #EBC46A">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A4B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M2 8V5a2 2 0 0 1 2-2h3"></path><path d="M17 3h3a2 2 0 0 1 2 2v3"></path><path d="M22 16v3a2 2 0 0 1-2 2h-3"></path><path d="M7 21H4a2 2 0 0 1-2-2v-3"></path><path d="m3 3 18 18"></path></svg>
+<p style="margin: 0; flex: 1 1 360px; font-size: 16px; line-height: 1.5; color: #3A2400"><strong>We can't see who sent this.</strong> Upload a wider screenshot showing the sender's address/number for a confident check.</p>
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 10px; background: #FFFFFF; border: 1px solid #C9A04A; color: #723D00; font-size: 15px; font-weight: 600; text-decoration: none">Upload a wider screenshot</a>
+</div>
+
+<div class="cols" style="display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; align-items: start">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+<div aria-hidden="true" style="position: relative; height: 260px; border-radius: 14px; background: #FFFFFF; border: 1px solid #D9DFE4; overflow: hidden">
+<div style="position: absolute; left: 0; right: 0; top: 0; height: 44px; background: repeating-linear-gradient(135deg, #FFF1CC 0 8px, #FFF8E6 8px 16px); border-bottom: 2px dashed #C9A04A; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #723D00">Sender cropped out</div>
+<div style="position: absolute; left: 14px; right: 30px; top: 64px; padding: 12px; border-radius: 14px 14px 14px 4px; background: #E9EDF0; display: flex; flex-direction: column; gap: 7px; filter: blur(1.4px)">
+<div style="height: 8px; border-radius: 4px; background: #9AA6B1; width: 92%"></div>
+<div style="height: 8px; border-radius: 4px; background: #9AA6B1; width: 100%"></div>
+<div style="height: 8px; border-radius: 4px; background: #9AA6B1; width: 70%"></div>
+<div style="height: 8px; border-radius: 4px; background: #5B8DB8; width: 60%"></div>
+</div>
+<div style="position: absolute; left: 14px; right: 60px; top: 160px; padding: 12px; border-radius: 14px 14px 14px 4px; background: #E9EDF0; display: flex; flex-direction: column; gap: 7px; filter: blur(1.4px)">
+<div style="height: 8px; border-radius: 4px; background: #9AA6B1; width: 100%"></div>
+<div style="height: 8px; border-radius: 4px; background: #9AA6B1; width: 55%"></div>
+</div>
+</div>
+<figcaption style="font-size: 13px; line-height: 1.45; color: #5F6B78">Your upload: top edge cropped, text slightly blurred.</figcaption>
+</figure>
+
+<section aria-labelledby="verdict" style="background: #FFF8E6; border: 1px solid #EBC46A; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8A4B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"></path><path d="M12 10v4"></path><path d="M12 17h.01"></path></svg>
+<h1 id="verdict" style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700; color: #723D00">SUSPICIOUS — Verify Before Acting</h1>
+</div>
+<span style="align-self: flex-start; padding: 5px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #EBC46A; font-size: 14px; font-weight: 600; color: #723D00">Confidence: Low (missing sender info)</span>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A2400">This reads like a bank “unusual activity” alert with a link, but without the sender we can't tell a real alert from a copy.</p>
+</section>
+</div>
+
+<section aria-labelledby="why" style="display: flex; flex-direction: column; gap: 14px">
+<h2 id="why" style="margin: 0; font-size: 20px; font-weight: 700">Why we flagged this</h2>
+<div class="cols" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #D9DFE4; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 700; color: #912018">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"></path><path d="M5 4h11l-2 4 2 4H5"></path></svg>
+Red flags detected</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5">
+<li>Asks you to “verify your account” through a link instead of the app.</li>
+</ul>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D9DFE4; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 700; color: #16202A">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+What's missing / needs verification</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5">
+<li>Screenshot cuts off the sender's phone number or address.</li>
+<li>The link text is too blurry to read the real web address.</li>
+<li>No account details only your real bank would know.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="plan" style="background: #FFFFFF; border: 1px solid #D9DFE4; border-radius: 16px; padding: 24px 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 id="plan" style="margin: 0; font-size: 20px; font-weight: 700">Your immediate action plan</h2>
+<p style="margin: 0; font-size: 15px; color: #4B5866">You told us: <strong style="color: #16202A">Just looking (haven't clicked anything)</strong></p>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px">
+<li><label style="display: flex; align-items: flex-start; gap: 14px; padding: 12px 4px; font-size: 16px; line-height: 1.5; cursor: pointer"><input type="checkbox" style="flex: none; margin: 2px 0 0; width: 22px; height: 22px; accent-color: #0E6B66">Don't tap the link or reply until you've checked.</label></li>
+<li><label style="display: flex; align-items: flex-start; gap: 14px; padding: 12px 4px; font-size: 16px; line-height: 1.5; cursor: pointer"><input type="checkbox" style="flex: none; margin: 2px 0 0; width: 22px; height: 22px; accent-color: #0E6B66">Open your bank's official app and look for the same alert there.</label></li>
+<li><label style="display: flex; align-items: flex-start; gap: 14px; padding: 12px 4px; font-size: 16px; line-height: 1.5; cursor: pointer"><input type="checkbox" style="flex: none; margin: 2px 0 0; width: 22px; height: 22px; accent-color: #0E6B66">Upload a wider screenshot for a confident verdict.</label></li>
+</ul>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":960,"height":1300}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

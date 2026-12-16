@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Verdict — High risk</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+@media (max-width:640px){.cols{grid-template-columns:minmax(0,1fr) !important}}
+a{color:#0E6B66}a:hover{color:#0A4F4B}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.92em;background:#F1F3F5;padding:1px 5px;border-radius:5px}
+</style>
+</helmet>
+<div style="min-height: 1300px; background: #F4F6F7; font-family: 'Public Sans', system-ui, sans-serif; color: #16202A; padding: 40px 24px 72px; box-sizing: border-box">
+<main style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+
+<a href="Main.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; text-decoration: none">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg>
+Check another message</a>
+
+<section aria-labelledby="verdict" style="background: #FEF3F2; border: 1px solid #F4B4AC; border-radius: 16px; padding: 24px 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#B42318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 2h8.2L22 7.9v8.2L16.1 22H7.9L2 16.1V7.9z"></path><path d="M12 8v5"></path><path d="M12 16h.01"></path></svg>
+<h1 id="verdict" style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; color: #912018">HIGH RISK — Likely a Scam</h1>
+<span style="margin-left: auto; padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F4B4AC; font-size: 14px; font-weight: 600; color: #912018">Confidence: High</span>
+</div>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3B1410">This is a classic USPS delivery “smishing” text trying to trick you into entering credit card details on a fake tracking site.</p>
+</section>
+
+<section aria-labelledby="why" style="display: flex; flex-direction: column; gap: 14px">
+<h2 id="why" style="margin: 0; font-size: 20px; font-weight: 700">Why we flagged this</h2>
+<div class="cols" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #D9DFE4; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 700; color: #912018">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"></path><path d="M5 4h11l-2 4 2 4H5"></path></svg>
+Red flags detected</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5">
+<li>Link goes to <code>usps-track-99.com</code>, not <code>usps.com</code>.</li>
+<li>Asks you to pay a $1.99 “redelivery fee” by card through that link.</li>
+<li>Pressure to act fast: “Your package will be returned in 12 hours.”</li>
+</ul>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D9DFE4; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 700; color: #16202A">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+What's missing / needs verification</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5">
+<li>Screenshot cuts off the sender's phone number.</li>
+<li>No tracking number you could check yourself on <code>usps.com</code>.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="plan" style="background: #FFFFFF; border: 1px solid #D9DFE4; border-radius: 16px; padding: 24px 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 id="plan" style="margin: 0; font-size: 20px; font-weight: 700">Your immediate action plan</h2>
+<p style="margin: 0; font-size: 15px; color: #4B5866">{{ planLead }}</p>
+</div>
+<span style="font-size: 14px; font-weight: 600; color: #0A4F4B">{{ progress }}</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 10px; background: #F4F6F7; font-size: 14px; color: #4B5866">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>
+<span>You told us: <strong style="color: #16202A">{{ exposureLabel }}</strong></span>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{ items }}" as="item" hint-placeholder-count="3">
+<li>
+<label style="display: flex; align-items: flex-start; gap: 14px; padding: 12px 4px; min-height: 44px; cursor: pointer; font-size: 16px; line-height: 1.5">
+<input type="checkbox" checked="{{ item.checked }}" onChange="{{ item.toggle }}" style="flex: none; margin: 2px 0 0; width: 22px; height: 22px; accent-color: #0E6B66">
+<span style="{{ item.textStyle }}">{{ item.text }}</span>
+</label>
+</li>
+</sc-for>
+</ul>
+</section>
+
+<p style="margin: 0; display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.55; color: #4B5866">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E6B66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"></path></svg>
+<span>Still unsure? Contact the company through its official app or a number you already trust, never the one in the message. This is an automated second opinion, not a guarantee.</span></p>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"exposure":{"editor":"enum","options":["Just looking","Clicked a link","Shared info / money"],"default":"Just looking"},"$preview":{"width":960,"height":1300}}'>
+var LABELS = {
+  'Just looking': "Just looking (haven't clicked anything)",
+  'Clicked a link': 'I clicked a link',
+  'Shared info / money': 'I replied or shared info / money'
+};
+var LEADS = {
+  'Just looking': 'Nothing is lost yet. These steps keep it that way.',
+  'Clicked a link': 'Contain it: limit what that link could do.',
+  'Shared info / money': 'Damage control. Do these first, in this order.'
+};
+var PLANS = {
+  'Just looking': [
+    'Do not reply (even “STOP” confirms your number is active).',
+    'Report it: forward the text to 7726 (SPAM).',
+    'Delete the message and block the sender.'
+  ],
+  'Clicked a link': [
+    'Close the page. Don’t type anything else into it.',
+    'If you entered a password there, change it on the real site and turn on 2FA.',
+    'Watch your bank and card statements this week for charges you don’t recognize.',
+    'Delete the message and block the sender.'
+  ],
+  'Shared info / money': [
+    'Call the number on the back of your bank card immediately to freeze compromised accounts.',
+    'Change your password on the real site and enable 2FA.',
+    'Report it at reportfraud.ftc.gov. A report helps if you need to dispute charges.',
+    'Stop replying. Scammers often follow up pretending to be “fraud support.”'
+  ]
+};
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { done: {} }; }
+  renderVals() {
+    var self = this;
+    var exp = PLANS[this.props.exposure] ? this.props.exposure : 'Just looking';
+    var done = this.state.done;
+    var count = 0;
+    var items = PLANS[exp].map(function (text, i) {
+      var key = exp + i;
+      var on = !!done[key];
+      if (on) count++;
+      return {
+        text: text,
+        checked: on,
+        textStyle: on ? 'text-decoration: line-through; color: #5F6B78' : '',
+        toggle: function () { var d = Object.assign({}, done); d[key] = !on; self.setState({ done: d }); }
+      };
+    });
+    return {
+      items: items,
+      exposureLabel: LABELS[exp],
+      planLead: LEADS[exp],
+      progress: count + ' of ' + items.length + ' done'
+    };
+  }
+}
+</script>
+</body>
+</html>

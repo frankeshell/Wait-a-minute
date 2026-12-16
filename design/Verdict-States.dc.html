@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Verdict banner states</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0E6B66}a:hover{color:#0A4F4B}
+</style>
+</helmet>
+<div style="min-height: 900px; background: #F4F6F7; font-family: 'Public Sans', system-ui, sans-serif; color: #16202A; padding: 48px 24px 64px; box-sizing: border-box">
+<main style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<header style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.01em">Calibrated risk verdicts</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4B5866">Every result opens with one of three banners. Color is never the only signal: each has its own icon shape, label and confidence.</p>
+</header>
+
+<section aria-labelledby="v-high" style="background: #FEF3F2; border: 1px solid #F4B4AC; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B42318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 2h8.2L22 7.9v8.2L16.1 22H7.9L2 16.1V7.9z"></path><path d="M12 8v5"></path><path d="M12 16h.01"></path></svg>
+<h2 id="v-high" style="margin: 0; font-size: 22px; font-weight: 700; color: #912018">HIGH RISK — Likely a Scam</h2>
+<span style="margin-left: auto; padding: 5px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F4B4AC; font-size: 14px; font-weight: 600; color: #912018">Confidence: High</span>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3B1410">This is a classic USPS delivery “smishing” text trying to trick you into entering credit card details on a fake tracking site.</p>
+</section>
+
+<section aria-labelledby="v-sus" style="background: #FFF8E6; border: 1px solid #EBC46A; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8A4B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"></path><path d="M12 10v4"></path><path d="M12 17h.01"></path></svg>
+<h2 id="v-sus" style="margin: 0; font-size: 22px; font-weight: 700; color: #723D00">SUSPICIOUS — Verify Before Acting</h2>
+<span style="margin-left: auto; padding: 5px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #EBC46A; font-size: 14px; font-weight: 600; color: #723D00">Mixed signals</span>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A2400">This looks like a bank fraud alert, but we can't see who sent it. Check the alert in your bank's own app before you respond.</p>
+</section>
+
+<section aria-labelledby="v-ok" style="background: #EEF8F1; border: 1px solid #9FD2B2; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#146C43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m8 12.5 2.8 2.8L16.5 9"></path></svg>
+<h2 id="v-ok" style="margin: 0; font-size: 22px; font-weight: 700; color: #0F5534">LIKELY LEGITIMATE — Standard Security Notice</h2>
+<span style="margin-left: auto; padding: 5px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #9FD2B2; font-size: 14px; font-weight: 600; color: #0F5534">Still verify via official app</span>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #0C2E1D">A routine sign-in notice from a known sender with no links or requests. You don't need to act, but open the official app if you didn't sign in.</p>
+</section>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #5F6B78">Rule of thumb: never show green when a sender is hidden or a link can't be checked. Uncertainty always rounds to yellow.</p>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":960,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
