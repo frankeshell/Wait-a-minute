@@ -17,6 +17,8 @@ The planned experience accepts pasted message text or screenshots, then presents
 
 ## App
 
+**Live MVP prototype:** [Open the Bolt.new prototype](https://frankeshell-wait-a-m-av5d.bolt.host/)
+
 The app is built with Bolt.new. This repository also contains an older Streamlit UI mockup in `app.py`; its verdict is fixed sample content and it does not analyze pasted text or uploaded screenshots or send content to a service.
 
 See [`docs/architecture.md`](docs/architecture.md) for details on the mockup behavior and its analysis limitations.
