@@ -15,18 +15,11 @@ The planned experience accepts pasted message text or screenshots, then presents
 - Direct users to independently verified official channels; never recommend replying to or calling contact details in a suspicious message.
 - Present assessments as guidance, not a guarantee. When in doubt, verify through the organization’s official website, app, or known phone number.
 
-## Run the UI prototype
+## App
 
-The current app is a Streamlit UI mockup. Its verdict is fixed sample content; it does not analyze pasted text or uploaded screenshots and does not send content to a service.
+The app is built with Bolt.new. This repository also contains an older Streamlit UI mockup in `app.py`; its verdict is fixed sample content and it does not analyze pasted text or uploaded screenshots or send content to a service.
 
-```sh
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-streamlit run app.py
-```
-
-See [`docs/architecture.md`](docs/architecture.md) for the mockup behavior and its analysis limitations.
+See [`docs/architecture.md`](docs/architecture.md) for details on the mockup behavior and its analysis limitations.
 
 ## Planned project areas
 
